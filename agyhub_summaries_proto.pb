@@ -1,0 +1,4 @@
+
+ı
+$261548d4-f7b5-4fa2-b18b-e2de0dad9513Ô
+Acknowledged. I am Antigravity, your autonomous build agent. I have ingested the professional mandate, the technical requirements, and the non-negotiable hygiene standards. I will operate with the precision of an institutional trading desk and the rigor of a senior software architect.qğŞÒè™”:"$f5be81ef-08ad-4eb5-ab04-163a681aaad4(:¦‡ŞÒØÀíRËŞÒüãÓîz:¦‡ŞÒÀÆ”0€\ŠÉ¦‡ŞÒØÀí$1fd10952-1a76-46af-aced-9d5c65ce5f752$261548d4-f7b5-4fa2-b18b-e2de0dad9513zØêíº2ƒÿ¼2œÑÉ2òºÅ2”«¿2ÕÖÌ2Ï¢Í2‰“Í2÷ÔÆ2ğ³2ó©Ó2“ãô1º²ƒ2çéÜ2»½Ä2ÔïÕ2ÍÑ½2èíº2“¼È2·‹¼2ëúŞ2àÔÆ2â÷ƒ2ğ±1¸†Ç2‘ïË2Óí°2ß÷Ö2ò³2Ş„×2íº¿2Í¢Í2¡½Ä2€¡á2Œ¶Ô2‹½Ä2ìµÔ2èâ2ĞÌÆ2 ½Ä2¶½Ä2í÷ƒ2â„×2¬Ä®2”‡È2‡È2Ñì¾2¯ÙÇ2ı¼Ä2ˆœ¶0¡õº2Ğí°2ôµÔ2ÏÑ½2¿²ƒ2ÓÒ¸2‰‡È2ãÔÆ2º‹¼2Ãì¾2Š½Ä2ÑÉ2ˆŸÌ2‚Å¼2®ïË2Ïì¾2ÁÈı1ƒåØ2ìÖÌ2ö±1ûÏò1°¾2ÏİÖ2Õ³Ê2„“Í2éúŞ2‚Ğò1¥ÅÉ0ÔÁÎ2¥ÀË2äÕÓ2­ÙÇ2şüÜ2³Ä®2Ôù¶2¦õº2’outside-of-project°
